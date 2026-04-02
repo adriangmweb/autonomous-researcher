@@ -658,6 +658,8 @@ Claude Code automatically loads nested `CLAUDE.md` files when working in their d
 1. **Scope boundaries prevent context contamination after compaction.** Reading unrelated artifacts during recovery introduces noise that's worse than having sparse context. Stick to task-linked artifacts only.
 2. **Add a consistency-check pass after reading recovery artifacts.** Cross-referencing numbers, dates, and decisions across artifacts catches drift with zero false positives and minimal overhead. 
 3. **Recovery quality improves with accumulated state, not degrades.** More artifacts = richer context for reconstruction. The risk isn't volume — it's contamination and drift.
+4. `2026-04-02` **TECHNIQUE**: Include a "failure-cause coverage" dimension in strategy scorecards for revival scenarios — it prevents rebuilding the same structural failure. (Source: E002, K003)
+5. `2026-04-02` **ANTIPATTERN**: Category creation risk is systematically underweighted when evaluating novel strategies. High competitive distance hides the GTM cost of educating a market. (Source: CR001, K003)
 
 <!-- Format when populated:
 - `{date}` **{Category}**: {Concise lesson}. (Source: {artifact ID or context})

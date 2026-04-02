@@ -1,7 +1,7 @@
 # Shared Knowledge Index
 
-> **Last updated**: —
-> **Last K ID**: K000
+> **Last updated**: 2026-04-02
+> **Last K ID**: K003
 
 Index of all Knowledge Cards synthesized from completed missions. Read this at mission start to see what prior knowledge is available.
 
@@ -9,15 +9,15 @@ Index of all Knowledge Cards synthesized from completed missions. Read this at m
 
 | ID | Title | Domain | Confidence | Source Mission |
 |---|---|---|---|---|
-
-_No cards yet. Run `/close-mission` at the end of a mission to generate cards._
+| K001 | Compound Root-Cause Analysis for Startup Failures | startup-analysis | 0.85 | codex/startup-revival-experiment |
+| K002 | COSS Monetization Failure Patterns | open-source-business | 0.80 | codex/startup-revival-experiment |
+| K003 | Revival Strategy Evaluation Scorecard | strategy-evaluation | 0.75 | codex/startup-revival-experiment |
 
 ## Completed Missions
 
 | Mission | Date | Outcome | Cards |
 |---|---|---|---|
-
-_No missions closed yet._
+| codex/startup-revival-experiment | 2026-04-02 | Lotus resurrection → PriceScope strategy | K001, K002, K003 |
 
 ---
 
